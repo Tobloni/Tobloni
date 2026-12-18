@@ -9,16 +9,6 @@ Currently open to internships in **Data Science**, **Data Analytics**, **Quant**
 
 ---
 
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-111111?style=flat-square&logo=scipy&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-111111?style=flat-square&logo=haskell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
-
----
-
 <p align="center">
   <img src="./recaman.gif" alt="Recamán Sequence" width="100%" />
 </p>
