@@ -1,6 +1,6 @@
 ### Tobias Loni
 
-B.Sc./M.Sc. student in **Mathematics** and **Data Science** at UBA. Research intern at **[GLOMAE](https://fi.uba.ar/investigacion/areas-de-investigacion/optica-y-laser/grupo-de-laser-optica-de-materiales-y-aplicaciones-electromagneticas)**
+B.Sc./M.Sc. student in **Mathematics** and **Data Science** at FCEN-UBA. Research intern at **[GLOMAE](https://fi.uba.ar/investigacion/areas-de-investigacion/optica-y-laser/grupo-de-laser-optica-de-materiales-y-aplicaciones-electromagneticas)**
 
 Currently open to internships in **Data Science**, **Data Analytics**, **Quant**, and **Applied Research**.
 
