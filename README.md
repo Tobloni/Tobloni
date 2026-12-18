@@ -19,4 +19,6 @@ Most of my time goes into numerical analysis, statistical reasoning, and Python 
 
 ---
 
-![Recamán Sequence](./recaman.svg)
+<p align="center">
+  <img src="./recaman.gif" alt="Recamán Sequence" width="100%" />
+</p>
