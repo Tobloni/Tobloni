@@ -1,16 +1,18 @@
-## Hi there 👋
+### I'm Tobias Loni
 
-<!--
-**Tobloni/Tobloni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc./M.Sc. student in **Mathematics** and **Data Science** at UBA. Research intern at **[GLOMAE](https://fi.uba.ar/investigacion/areas-de-investigacion/optica-y-laser/grupo-de-laser-optica-de-materiales-y-aplicaciones-electromagneticas)**, turning noisy experimental signals into clean quantitative models.
 
-Here are some ideas to get you started:
+Most of my time goes into numerical analysis, statistical reasoning, and Python data workflows. Currently open to internships in **Data Science**, **Data Analytics**, **Quant**, and **Applied Research**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tu-usuario/)
+[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:tu-email@ejemplo.com)
+
+---
+
+**Stack**
+
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-111111?style=flat-square&logo=scipy&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-111111?style=flat-square&logo=haskell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
